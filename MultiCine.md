@@ -20,6 +20,8 @@ ubicación espacial
 ## Objetivos
 
 ### Objetivo General
+Fundamentar un programa o sistema a partir del lenguaje Java, con el fin de facilitar la gestión para una Sala de Cine. 
+
 ### Objetivos Específicos
 ##
 ## Justificación
