@@ -10,4 +10,14 @@
 6. Referencias
 ***
 
+## Descripción del problema
 
+## Objetivos
+
+### Objetivo General
+### Objetivos Específicos
+##
+## Justificación
+## Marco Teórico
+## Metodología
+## Referencias
