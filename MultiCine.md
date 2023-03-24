@@ -11,6 +11,11 @@
 ***
 
 ## Descripción del problema
+El problema radica en la administración de _Salas de Cine_ y su insuficiente sistema para gestionar la venta de boletas, la presteza del servicio.
+
+
+ubicación espacial
+
 
 ## Objetivos
 
