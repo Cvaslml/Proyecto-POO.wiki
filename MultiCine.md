@@ -23,6 +23,13 @@ ubicación espacial
 Fundamentar un programa o sistema a partir del lenguaje Java, con el fin de facilitar la gestión para una Sala de Cine. 
 
 ### Objetivos Específicos
+
+Establecer múltiples funciones que favorezca la administración.
+
+Mostrar una interfaz gráfica de uso fácil.
+
+Definir una estructura operativa precisa y funcional. 
+
 ##
 ## Justificación
 ## Marco Teórico
