@@ -24,11 +24,11 @@ Fundamentar un programa o sistema a partir del lenguaje Java, con el fin de faci
 
 ### Objetivos Específicos
 
-Establecer múltiples funciones que favorezca la administración.
+•Establecer múltiples funciones que favorezca la administración.
 
-Mostrar una interfaz gráfica de uso fácil.
+•Mostrar una interfaz gráfica de uso fácil.
 
-Definir una estructura operativa precisa y funcional. 
+•Definir una estructura operativa precisa y funcional. 
 
 ##
 ## Justificación
