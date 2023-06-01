@@ -1,13 +1,13 @@
 # Índice :octocat:
-1. Descripción del problema :feelsgood:
-2. Objetivos
-   > 2.1. General
+1. Descripción del problema :suspect:
+2. Objetivos :feelsgood:
+   > 2.1. General :hurtrealbad:
 
-   > 2.2. Específicos
-3. Justificación
-4. Marco Teórico
-5. Metodología
-6. Referencias
+   > 2.2. Específicos :feelsgood:
+3. Justificación :goberserk:
+4. Marco Teórico :finnadie:
+5. Metodología :rage4:
+6. Referencias :godmode:
 ***
 
 ## **Descripción del problema**
