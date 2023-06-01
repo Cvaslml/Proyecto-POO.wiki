@@ -13,10 +13,6 @@
 ## Descripción del problema
 El problema radica en la administración de _Salas de Cine_ y su insuficiente sistema para gestionar la venta de boletas, la presteza del servicio.
 
-
-ubicación espacial
-
-
 ## Objetivos
 
 ### Objetivo General
@@ -26,7 +22,7 @@ Fundamentar un programa o sistema a partir del lenguaje Java, con el fin de faci
 
 • Establecer múltiples funciones que favorezca la administración.
 
-• Mostrar una interfaz gráfica de uso fácil.
+• Mostrar una interfaz gráfica de uso fácil (de modo: ubicación espacial).
 
 • Definir una estructura operativa precisa y funcional. 
 
