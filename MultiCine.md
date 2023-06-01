@@ -16,13 +16,13 @@ El problema radica en la administración de ***Salas de Cine*** y su sistema ins
 • Falta de disponibilidad de boletas.
 • Lenta entrega de boletas.
 • Falta de información actualizada.
-• Impacto en la satisfacción y fidelización de los clientes.
+• Impacto en la satisfacción y fidelización de los clientes. :shipit: 
 
 
 ## **Objetivos**
 
 ### ***Objetivo General***
-Desarrollar un programa o sistema basado en el lenguaje Java que facilite la gestión de una Sala de Cine, mejorando la eficiencia en la venta de boletas, agilizando los procesos de atención al cliente y proporcionando herramientas para la administración efectiva de la sala.
+Desarrollar un programa o sistema basado en el lenguaje Java que facilite la gestión de una Sala de Cine, mejorando la eficiencia en la venta de boletas, agilizando los procesos de atención al cliente y proporcionando herramientas para la administración efectiva de la sala. 
 
 ### ***Objetivos Específicos***
 
@@ -53,10 +53,16 @@ Pérdida de oportunidades de negocio: La falta de un sistema eficiente de venta 
 
 En resumen, la ineficiente gestión de la venta de boletas y la falta de presteza en el servicio en las Salas de Cine representan un problema que afecta tanto a los clientes como a la viabilidad económica de los cines. Es necesario implementar un sistema más eficiente y ágil que permita una gestión más efectiva de la venta de boletas y mejore la experiencia general del cliente. Esto contribuirá a aumentar la satisfacción de los clientes, fortalecer la reputación del cine y asegurar su competitividad en el mercado.
 
+:neckbeard:
+
 ## **Marco Teórico**
+
+:bowtie:
+
 ## **Metodología**
 
-
-
+:fishsticks:
 
 ## **Referencias**
+
+:trollface:
