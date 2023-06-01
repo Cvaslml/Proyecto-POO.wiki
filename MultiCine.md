@@ -1,7 +1,7 @@
 # Índice :octocat:
 1. Descripción del problema :suspect:
-2. Objetivos :feelsgood:
-   > 2.1. General :hurtrealbad:
+2. Objetivos :hurtrealbad:
+   > 2.1. General :feelsgood: 
 
    > 2.2. Específicos :goberserk:
 3. Justificación :rage1: 
