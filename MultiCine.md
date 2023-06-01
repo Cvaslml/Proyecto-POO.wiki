@@ -10,8 +10,8 @@
 6. Referencias
 ***
 
-## Descripción del problema
-El problema radica en la administración de _Salas de Cine_ y su sistema insuficiente para gestionar la presteza en el servicio, esto abarca diversos aspectos que afectan tanto a los clientes como a la eficiencia operativa de los cines como lo es: 
+## **Descripción del problema**
+El problema radica en la administración de ***Salas de Cine*** y su sistema insuficiente para gestionar la presteza en el servicio, esto abarca diversos aspectos que afectan tanto a los clientes como a la eficiencia operativa de los cines como lo es: 
 • Ineficiencia en la gestión de la venta de boletas
 • Falta de disponibilidad de boletas.
 • Lenta entrega de boletas.
