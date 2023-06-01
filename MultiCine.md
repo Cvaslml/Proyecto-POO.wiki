@@ -64,5 +64,5 @@ En resumen, la ineficiente gestión de la venta de boletas y la falta de prestez
 :fishsticks:
 
 ## **Referencias**
-[^1]
+nota de pie[^1].
 :trollface:
