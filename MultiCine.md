@@ -3,8 +3,8 @@
 2. Objetivos :feelsgood:
    > 2.1. General :hurtrealbad:
 
-   > 2.2. Específicos :feelsgood:
-3. Justificación :goberserk:
+   > 2.2. Específicos :goberserk:
+3. Justificación :rage1: 
 4. Marco Teórico :finnadie:
 5. Metodología :rage4:
 6. Referencias :godmode:
