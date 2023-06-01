@@ -1,4 +1,4 @@
-# Índice
+# Índice :octocat:
 1. Descripción del problema
 2. Objetivos
    > 2.1. General
@@ -60,4 +60,3 @@ En resumen, la ineficiente gestión de la venta de boletas y la falta de prestez
 
 
 ## **Referencias**
-:+1:
